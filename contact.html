@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contacte moi</title>
+</head>
+<body>
+        <header><!-- -->>
+        <h1>DOSSO WAIDE</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">accueil</a></li>
+                <li><a href="ma-ville.html">ma ville</a></li>
+                <li><a href="plats.html">Mes Plats</a></li>
+                <li><a href="contact.html">me contacter</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Ecris-moi</h2><br>
+        <section>
+            <form action="get">
+            <div>
+                <label for="nom"> ton nom</label>
+                <input type="text" name="nom" id="nom" 
+                required>
+            </div>
+        </section><br>
+        <section>
+            <div>
+                <label for="mail"> ton email</label>
+                <input type="email" id="mail" name="mail"
+                required>
+            </div>
+        </section><br>
+        <section>
+            <div>
+                <label for="date"> la date de rendez-vous</label>
+                <input type="date" id="date" name="date">
+            </div>
+        </section><br>
+        <section>
+            <div>
+                <label for="nombre"> le nombre de personne invitées</label>
+                <input type="number" id="nombre" name="nombre">
+            </div><br>
+            <div>
+                <label for="message">le sujet de ton message</label>
+                    <select name="ton sujet" id="message" 
+                    required>
+                        <option value=""></option>
+                        <option value="une question">une question</option>
+                        <option value="projet ensemble">projet ensemble</option>
+                        <option value="autre chose"> autre chose</option>
+                    </select>
+                </div><br>
+                <div>
+                    <label for="tonm"> ton message</label>
+                    <textarea name="tonm" id="tonm" rows="5" placeholder="tape ton message ici"></textarea>
+                </div><br>
+                 <button>valider</button>
+                 </form>
+        </section>
+    </main>
+</body>
+</html>
