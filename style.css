@@ -2,12 +2,13 @@ body{
     background-color: rgb(230, 230, 165);
     font-size: 18px;
     line-height: 1.6;
+    font-family: "Nunito", Arial, sans-serif;
 }
 h1 {
-    color: rgb(31, 1, 8);
+    color: rgb(30, 33, 120);
 }
 h2{
-    color: rgb(31, 1, 8);
+    color: rgb(17, 17, 86);
 }
 a{
     font-weight: 700px;
@@ -15,7 +16,14 @@ a{
 }
 footer{
     text-align: center;
+    position:sticky;
+    z-index: 100;
 }
 .intro{
     font-size: 22px;
 }
+.prix{
+    color:rebeccapurple;
+    
+}
+
