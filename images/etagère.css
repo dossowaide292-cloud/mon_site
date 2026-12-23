@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  margin: 1rem;
+}
+
+.etagere {
+  background-color: #fef3c7;
+  border-bottom: 10px solid #61010a;
+  height: 220px;
+  display: flex;
+ justify-content: space-around;
+  align-items: flex-end;
+}
+
+.produit {
+  width: 90px;
+  color: white;
+  font-weight: 700;
+  padding: 0.5rem;
+  border-radius: 6px;
+}
+
+.lait {
+  background-color: #062872;
+  height: 150px;
+}
+
+.sucre {
+  background-color: #38312f;
+  height: 100px;
+}
+
+.savon {
+  background-color: #3e0e0e;
+  height: 60px;
+}

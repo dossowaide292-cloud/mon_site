@@ -3,7 +3,7 @@
 }
 
 body {
-  background-color: #dfd9b0;
+  background-color: #1d1901;
   font-family: sans-serif;
   margin: 0;
 }
@@ -74,7 +74,7 @@ body {
   font-size: 1.25rem;
 }
 .menu{
-    background-color: #27201b;
+    background-color: #a46e1e;
     display: inline-block;
    color:aliceblue;
    border-radius: 5px;
@@ -141,16 +141,26 @@ header{
     position:sticky;
     top: 0;
     z-index: 100;
+    display: flex;
+    justify-content: space-between;
 }
 .whatsapp{
     color:aliceblue;
-    background-color: rgb(5, 28, 5);
+    background-color: rgb(10, 141, 10);
     text-decoration: none;
      padding: 0.25rem 0.75rem;
      bottom:0 ;
-     left:150vh;
-     position:sticky;
-    z-index: 100;
-    border-radius: 5px;
-
+     left:200vh;
+     position:fixed;
+     z-index: 100;
+     border-radius: 5px;
+     box-shadow: 0px 12px rgb(0,0,0,0.9);
+}
+h1{
+    color: aliceblue;
+}
+ul{
+   list-style: none;
+   gap: 1rem;
+   display: flex;
 }
